@@ -66,3 +66,35 @@ print out the type of “y”
 
 # Hands-on exercise #6
 https://docs.google.com/forms/d/e/1FAIpQLSfyN4xMJZPoz_2bVy-BXctXfb1a64n4deYF9jj6JLnhpwA3dw/viewform
+
+# Hands-on exercise #7
+Write a program that prints a number in decimal, binary, and hex
+
+# Hands-on exercise #8
+Using the following operators, write expressions and assign their values to variables:
+g ==
+h<=
+i>=
+j!=
+k<
+l>
+Now print each of the variables. 
+
+# Hands-on exercise #9
+Create TYPED and UNTYPED constants. Print the values of the constants.
+
+# Hands-on exercise #10
+Write a program that 
+assigns an int to a variable
+prints that int in decimal, binary, and hex
+shifts the bits of that int over 1 position to the left, and assigns that to a variable
+prints that variable in decimal, binary, and hex
+
+# Hands-on exercise #11
+Create a variable of type string using a raw string literal. Print it.
+
+# Hands-on exercise #12
+Using iota, create 4 constants for the NEXT 4 years. Print the constant values.
+
+# Hands-on exercise #13
+https://docs.google.com/forms/d/e/1FAIpQLSfjhxXjo0r_OsVys58B1lVs35CLPpneVcjiEKTPsLuQs4mftA/viewform
